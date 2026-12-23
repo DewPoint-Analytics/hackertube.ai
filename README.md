@@ -8,7 +8,7 @@
 
 <p align="center">
   <b>The AI & data science roadmap, curated from 20 years of Hacker News.</b><br>
-  272 YouTube videos and full courses in 11 stages, from your first look at AI to building agents with Claude.<br>
+  Five 90-day courses and 763 YouTube videos and full courses in 11 stages, from your first look at AI to building agents with Claude.<br>
   Free. Beginner to advanced. No algorithm.
 </p>
 
@@ -17,8 +17,8 @@
 </p>
 
 <p align="center">
-  <a href="https://dewpoint-analytics.github.io/hackertube.ai/"><img src="https://img.shields.io/badge/videos%20%26%20courses-272-0d5c86" alt="272 videos and courses"></a>
-  <a href="https://dewpoint-analytics.github.io/hackertube.ai/#universities"><img src="https://img.shields.io/badge/MIT%20%C2%B7%20Stanford%20%C2%B7%20Harvard-62%20lectures%20%26%20courses-a31f34" alt="62 MIT, Stanford and Harvard lectures and courses"></a>
+  <a href="https://dewpoint-analytics.github.io/hackertube.ai/"><img src="https://img.shields.io/badge/videos%20%26%20courses-763-0d5c86" alt="763 videos and courses"></a>
+  <a href="https://dewpoint-analytics.github.io/hackertube.ai/#universities"><img src="https://img.shields.io/badge/MIT%20%C2%B7%20Stanford%20%C2%B7%20Harvard-115%20lectures%20%26%20courses-a31f34" alt="115 MIT, Stanford and Harvard lectures and courses"></a>
   <a href="https://hackertube.org"><img src="https://img.shields.io/badge/data-HackerTube%20(Karpathy)-ff6600" alt="Data from HackerTube"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/%C2%A9-AkinoDew%20%C2%B7%20all%20rights%20reserved-555" alt="All rights reserved"></a>
   <a href="https://www.anthropic.com/claude"><img src="https://img.shields.io/badge/built%20with-Claude%20Opus%205.5-c15f3c" alt="Built with Claude Opus 5.5"></a>
@@ -35,9 +35,13 @@
 
 ## What it is
 
-HackerTube.AI is a free, YouTube-style learning site for AI and data science. It brings together the videos experienced engineers have recommended again and again on Hacker News over 20 years, plus full courses from MIT, Stanford and Harvard, and puts them in order from beginner to advanced. You can pick one of three roadmaps (AI Engineer, AI & ML Engineer, AI & Data Science), follow a 6-month intensive or a week-by-week study plan, and track your progress. There's no account and no algorithm, and everything stays in your browser.
+HackerTube.AI is a free, YouTube-style learning site for AI and data science. It brings together the videos experienced engineers have recommended again and again on Hacker News over 20 years, plus full courses from MIT, Stanford and Harvard, and puts them in order from beginner to advanced. You can take five 90-day courses, each going from Basic to Intermediate to Advanced, or pick one of the roadmaps below, and track your progress. There's no account and no algorithm, and your progress stays in your browser. The site counts page opens and clicks, as anonymous totals.
 
 **[▶ Start the roadmap](https://dewpoint-analytics.github.io/hackertube.ai/)**
+
+**Five 90-day courses:** [Foundations](https://dewpoint-analytics.github.io/hackertube.ai/#course-1) · [Machine learning](https://dewpoint-analytics.github.io/hackertube.ai/#course-2) · [Deep learning and LLMs](https://dewpoint-analytics.github.io/hackertube.ai/#course-3) · [AI engineering](https://dewpoint-analytics.github.io/hackertube.ai/#course-4) · [Advanced topics and capstone](https://dewpoint-analytics.github.io/hackertube.ai/#course-5)
+
+**Four roadmaps:** [AI Engineer](https://dewpoint-analytics.github.io/hackertube.ai/ai-engineer/) · [AI & ML Engineer](https://dewpoint-analytics.github.io/hackertube.ai/ai-ml-engineer/) · [AI & Data Science](https://dewpoint-analytics.github.io/hackertube.ai/ai-data-science/) · [AI for your job, no coding](https://dewpoint-analytics.github.io/hackertube.ai/ai-for-your-job/)
 
 ## Credits
 
