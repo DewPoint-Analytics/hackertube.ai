@@ -1,13 +1,13 @@
 <p align="center">
   <a href="https://dewpoint-analytics.github.io/hackertube.ai/">
-    <img src="banner.svg" alt="HackerTube.AI: the AI and data science roadmap, curated from 20 years of Hacker News" width="100%">
+    <img src="banner.svg" alt="HackerTube.AI: the AI roadmap, curated from 20 years of Hacker News" width="100%">
   </a>
 </p>
 
 <h1 align="center">HackerTube.AI</h1>
 
 <p align="center">
-  <b>The AI & data science roadmap, curated from 20 years of Hacker News.</b><br>
+  <b>The AI roadmap, curated from 20 years of Hacker News.</b><br>
   Five 30-day courses, a library of 7,424 videos and 204 books, papers and articles, from your first look at AI to building agents with Claude.<br>
   Free. Beginner to advanced. No algorithm.
 </p>
@@ -33,17 +33,17 @@
 </p>
 
 > [!NOTE]
-> An unofficial data-science edition of [HackerTube](https://hackertube.org) by Andrej Karpathy. Not affiliated with or endorsed by HackerTube.
+> An unofficial AI-learning edition of [HackerTube](https://hackertube.org) by Andrej Karpathy. Not affiliated with or endorsed by HackerTube.
 
 ## What it is
 
-HackerTube.AI is a free, YouTube-style learning site for AI and data science. It brings together the videos experienced engineers have recommended again and again on Hacker News over 20 years, plus full courses from MIT, Stanford and Harvard, and puts them in order from beginner to advanced. You can take five 30-day courses, each going from Basic to Intermediate to Advanced, or pick one of the roadmaps below, and track your progress. When you want more, there is a complete library of university courses, lab talks and conference sessions, and a reading list for people who prefer books. There's no account and no algorithm, and your progress stays in your browser. The site counts page opens and clicks, as anonymous totals.
+HackerTube.AI is a free, YouTube-style learning site for AI. It brings together the videos experienced engineers have recommended again and again on Hacker News over 20 years, plus full courses from MIT, Stanford and Harvard, and puts them in order from beginner to advanced. You can take five 30-day courses, each going from Basic to Intermediate to Advanced, or pick one of the roadmaps below, and track your progress. When you want more, there is a complete library of university courses, lab talks and conference sessions, and a reading list for people who prefer books. There's no account and no algorithm, and your progress stays in your browser. The site counts page opens and clicks, as anonymous totals.
 
 **[▶ Start the roadmap](https://dewpoint-analytics.github.io/hackertube.ai/)**
 
 **Five 30-day courses** (one to two hours of must-have videos a day, with optional deep dives)**:** [Foundations](https://dewpoint-analytics.github.io/hackertube.ai/#course-1) · [Machine learning](https://dewpoint-analytics.github.io/hackertube.ai/#course-2) · [Deep learning and LLMs](https://dewpoint-analytics.github.io/hackertube.ai/#course-3) · [AI engineering](https://dewpoint-analytics.github.io/hackertube.ai/#course-4) · [Advanced topics and capstone](https://dewpoint-analytics.github.io/hackertube.ai/#course-5)
 
-**Four roadmaps:** [AI Engineer](https://dewpoint-analytics.github.io/hackertube.ai/ai-engineer/) · [AI & ML Engineer](https://dewpoint-analytics.github.io/hackertube.ai/ai-ml-engineer/) · [AI & Data Science](https://dewpoint-analytics.github.io/hackertube.ai/ai-data-science/) · [AI for your job, no coding](https://dewpoint-analytics.github.io/hackertube.ai/ai-for-your-job/)
+**Three roadmaps:** [AI Engineer](https://dewpoint-analytics.github.io/hackertube.ai/ai-engineer/) · [AI & ML Engineer](https://dewpoint-analytics.github.io/hackertube.ai/ai-ml-engineer/) · [AI for your job, no coding](https://dewpoint-analytics.github.io/hackertube.ai/ai-for-your-job/)
 
 <p align="center"><a href="https://dewpoint-analytics.github.io/hackertube.ai/#roadmaps"><img src="roadmap.svg" alt="The roadmap: Foundations, Machine learning, Deep learning and LLMs, AI engineering, then Advanced topics and capstone. 30 days each." width="100%"></a></p>
 
@@ -51,7 +51,7 @@ HackerTube.AI is a free, YouTube-style learning site for AI and data science. It
 
 | | |
 |---|---|
-| **[Roadmap videos](https://dewpoint-analytics.github.io/hackertube.ai/#roadmaps)** | 763 hand-picked videos and full courses in 11 stages, 115 of them from MIT, Stanford and Harvard |
+| **[Roadmap videos](https://dewpoint-analytics.github.io/hackertube.ai/#roadmaps)** | 745 hand-picked videos and full courses in 11 stages, 114 of them from MIT, Stanford and Harvard |
 | **[Complete library](https://dewpoint-analytics.github.io/hackertube.ai/#library)** | 7,424 videos in 349 courses and series, sorted into Foundation, Basic, Intermediate and Advanced. It includes Carnegie Mellon, Berkeley and all eight Ivy League universities |
 | **[Agentic AI](https://dewpoint-analytics.github.io/hackertube.ai/#library-agents)** | Agent courses, talks and workshops, with a separate view for [what's new in 2026](https://dewpoint-analytics.github.io/hackertube.ai/#library-new) |
 | **[Books and articles](https://dewpoint-analytics.github.io/hackertube.ai/#reading)** | 204 textbooks, popular and business books, research papers, articles and reports, 140 of them free to read |
