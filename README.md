@@ -27,6 +27,7 @@
 
 <p align="center">
   <a href="https://dewpoint-analytics.github.io/hackertube.ai/"><b>Open the site</b></a> ·
+  <a href="https://dewpoint-analytics.github.io/hackertube.ai/#walkthrough">Watch how it works</a> ·
   <a href="https://dewpoint-analytics.github.io/hackertube.ai/#roadmaps">Choose a roadmap</a> ·
   <a href="https://dewpoint-analytics.github.io/hackertube.ai/#universities">MIT, Stanford & Harvard</a>
 </p>
